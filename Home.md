@@ -101,4 +101,4 @@ The `RoomViewSet` follows the same pattern as `FloorViewSet`:
 1. Claude Desktop + MCP rather than gradio because I don't need to make any UI. Claude desktop is ready made for me.
 
 #  [Demo]
-
+https://www.youtube.com/watch?v=f6ee5cMNcSA
